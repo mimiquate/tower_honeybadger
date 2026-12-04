@@ -53,7 +53,7 @@ defmodule TowerHoneybadger.MixProject do
 
       # Test
       {:bandit, "~> 1.5", only: :test},
-      {:test_server, "~> 0.1.20", only: :test}
+      {:test_server, "~> 0.1.20 or ~> 1.0.0", only: :test}
     ]
   end
 
